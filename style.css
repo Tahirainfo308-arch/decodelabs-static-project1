@@ -1,0 +1,214 @@
+/* ==========================================================================
+   RESET & BASE STYLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7; /* Increased line-height for better spacing */
+    color: #333333;
+    background-color: #fcfcfc;
+    font-size: 18px; /* Base font size increased from 16px to 18px */
+}
+
+/* ==========================================================================
+   HEADER & NAVIGATION STYLES
+   ========================================================================== */
+.header-nav {
+    height: 90px; /* Slightly increased for better scale */
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container h2 {
+    color: #2b5c8f;
+    font-size: 28px; /* Increased from 24px */
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.main-nav ul li {
+    margin-left: 30px;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #444444;
+    font-weight: bold;
+    font-size: 18px; /* Increased size */
+    transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+    color: #2b5c8f;
+}
+
+/* ==========================================================================
+   HERO SECTION STYLES
+   ========================================================================== */
+.hero-container {
+    min-height: 65vh;
+    background: linear-gradient(135deg, #e6f0fa 0%, #cce0f5 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero-content h1 {
+    font-size: 48px; /* Increased from 42px */
+    color: #1a3a5f;
+    margin-bottom: 24px;
+}
+
+.hero-content p {
+    font-size: 22px; /* Increased from 18px */
+    color: #4a5a6a;
+    margin-bottom: 35px;
+    max-width: 750px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: #2b5c8f;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 18px; /* Increased from 16px */
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #1a3a5f;
+}
+
+/* ==========================================================================
+   MACRO CONTENT GRID STYLES (12-Column Blueprint Rules)
+   ========================================================================== */
+.content-grid {
+    max-width: 1200px;
+    margin: 80px auto; /* Expanded row margin */
+    padding: 0 24px;   
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 30px; /* Enhanced gutter */
+}
+
+.grid-module {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 40px; /* Increased padding */
+}
+
+#about.grid-module {
+    grid-column: span 6; /* Balanced columns */
+}
+
+#skills.grid-module {
+    grid-column: span 6; /* Balanced columns */
+}
+
+.grid-module h2 {
+    color: #1a3a5f;
+    font-size: 28px; /* Increased from 22px */
+    margin-bottom: 24px;
+    border-bottom: 2px solid #e6f0fa;
+    padding-bottom: 12px;
+}
+
+.grid-module p {
+    color: #444444;
+    font-size: 18px; /* Increased from 15px */
+}
+
+.skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.skill-item {
+    background-color: #fafbfc;
+    padding: 20px;
+    border-left: 5px solid #2b5c8f;
+    border-radius: 0 4px 4px 0;
+}
+
+.skill-item h3 {
+    font-size: 20px; /* Increased from 16px */
+    color: #2b5c8f;
+    margin-bottom: 8px;
+}
+
+.skill-item p {
+    font-size: 17px; /* Increased text clarity inside skills */
+    color: #555555;
+}
+
+/* ==========================================================================
+   FOOTER STYLES
+   ========================================================================== */
+.main-footer {
+    height: 400px; 
+    background-color: #1a3a5f; 
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact-info-block h3 {
+    font-size: 28px; /* Increased */
+    margin-bottom: 20px;
+}
+
+.contact-info-block p {
+    font-size: 18px; /* Increased */
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 992px) {
+    #about.grid-module, 
+    #skills.grid-module {
+        grid-column: span 12; /* Stack layout seamlessly on medium/small screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .header-nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+    .main-nav ul {
+        margin-top: 20px;
+    }
+    .hero-content h1 {
+        font-size: 36px;
+    }
+}
